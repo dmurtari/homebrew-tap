@@ -1,6 +1,6 @@
 cask "manytime" do
-  version "1.6.0"
-  sha256 "2fddf849c0c35a171c8ab924d8717fb378d250c3699a5986fd7d94275bb954c9"
+  version "2.0.0"
+  sha256 "7cc5b6a3dab00745a1a8fc70073bc078ef346663064c1da90c8503a7c9389d0e"
 
   url "https://gitlab.com/dmurtari/ManyTime/-/releases/#{version}/downloads/ManyTime-#{version}.zip"
   name "ManyTime"
