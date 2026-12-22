@@ -1,6 +1,6 @@
 # Taps
 
-## [ManyTime](https://codeberg.org/dmurtari/ManyTime)
+## [ManyTime](https://gitlab.com/dmurtari/ManyTime)
 
 ```sh
 brew tap dmurtari/tap
